@@ -45,6 +45,5 @@ ENV EXTENSION_PATH=/app/extensions/whatsapp-recorder/dist \
 # login, CloakBrowser's fingerprint). GoLogin keeps its profiles in its own
 # cloud; its Orbita browser (~400 MB) downloads to /root/.gologin on first use —
 # mount a volume there too, or every restart downloads it again.
-VOLUME ["/data", "/root/.gologin"]
 
 ENTRYPOINT ["./docker-entrypoint.sh"]
